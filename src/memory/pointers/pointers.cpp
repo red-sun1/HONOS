@@ -10,8 +10,8 @@ namespace menu
 	{
         g_pointers = this;
         return;//temporary disabler
-
-        ///
+       //this was an attempt at using this but i went a different way
+        ///https://www.unknowncheats.me/forum/grand-theft-auto-vi/783680-native-invoker.html
 
 		memory::pattern_batch batch; 
         batch.add("TLS", "65 48 8B 04 25 58 00 00 00 48 8B 00 48 8B 90 ? ? ? ? 31 C0 48 85 D2 75 03 89 01 C3", [this](memory::handle ptr) {

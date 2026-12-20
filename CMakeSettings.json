@@ -1,0 +1,18 @@
+﻿{
+  "configurations": [
+    {
+      "name": "x64-dev",
+      "generator": "Ninja",
+      "configurationType": "dev",
+      "inheritEnvironments": ["msvc_x64_x64"],
+      "buildRoot": "${projectDir}\\out\\build\\${name}",
+      "installRoot": "${projectDir}\\out\\install\\${name}",
+      "cmakeCommandArgs": [
+        "-DCMAKE_BUILD_TYPE=dev",
+        "-DCMAKE_UNITY_BUILD=ON"
+      ],
+      "buildCommandArgs": "",
+      "ctestCommandArgs": ""
+    }
+  ]
+}   

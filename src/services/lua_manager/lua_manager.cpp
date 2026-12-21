@@ -1,10 +1,5 @@
 #include "lua_manager.hpp"
-#include "bindings/gui_bindings.hpp"
 #include "gui_designer.hpp"
-
-#include <algorithm>
-#include <fstream>
-#include <stdexcept>
 
 namespace menu
 {
@@ -27,7 +22,7 @@ namespace menu
         const auto ex_main = get_scripts_root() / "example_lua.lua";
         std::ofstream exm(ex_main, std::ios::binary | std::ios::out);
         if (exm.is_open())
-            exm << gui_designer.default_lua();
+            exm << gui_designer.example_lua();
         const auto help_main = get_scripts_root() / "helpers.lua";
         std::ofstream hel(help_main, std::ios::binary | std::ios::out);
         if (hel.is_open())

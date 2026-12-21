@@ -5015,7 +5015,7 @@ namespace SCRIPT
     inline int      _GET_ENTITY_FIXTURE_TYPE_COUNT(Hash site, int kind) { return invoke<int>(0x6A1E5D2F30F2398Bull, site, kind); }
     inline Any      _GET_ENTITY_ROBBERY_INFO(Any p0, Any p1, Any p2) { return invoke<Any>(0x42781B0042461BADull, p0, p1, p2); }
     inline Any      _GET_FIXTURE_ROBBERY_INFO(Any site, Any index, Any outInfo) { return invoke<Any>(0xE4F7CE1717B715B2ull, site, index, outInfo); }
-    inline Hash     _GET_HASH_OF_THREAD(int threadId) { return invoke<Hash>(0xCA4D7C2F8DB34762ull, threadId); }
+    inline Hash     _GET_HASH_OF_THREAD(int threadId) { return invoke<Hash>(0xCA4D7C2F8DB34762ull, threadId); }//pretty sure u need this to spawn vehicles/peds and such, look into me later
     inline int      _GET_LOADED_ROBBERY_SITE_COUNT() { return invoke<int>(0x5E5F5D677AF55278ull); }
     inline Any      _GET_LOADED_ROBBERY_SITE_INFO(Any p0, Any p1) { return invoke<Any>(0x28615A54F6695440ull, p0, p1); }
     inline Any      _GET_NAME_HASH_OF_GUID(Any p0, Any p1) { return invoke<Any>(0xFDE509DAE3D96C66ull, p0, p1); }

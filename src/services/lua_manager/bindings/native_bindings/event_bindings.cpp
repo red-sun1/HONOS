@@ -1,0 +1,51 @@
+#include "native_bindings.hpp"
+#include "game/natives.h"
+
+namespace menu
+{
+    void register_event_bindings(sol::state& lua)
+    {
+        sol::table bindings = lua.create_named_table("EVENT");
+
+        bindings.set_function("_ADD_MODEL_TO_EVENT_MONITOR", &EVENT::_ADD_MODEL_TO_EVENT_MONITOR);
+        bindings.set_function("_ADD_OBJECT_MONITOR", &EVENT::_ADD_OBJECT_MONITOR);
+        bindings.set_function("_ADD_OBJECT_VOLUME_MONITOR", &EVENT::_ADD_OBJECT_VOLUME_MONITOR);
+        bindings.set_function("_CAN_ADD_OBJECT_MONITOR", &EVENT::_CAN_ADD_OBJECT_MONITOR);
+        bindings.set_function("_CREATE_SHOCKING_EVENT", &EVENT::_CREATE_SHOCKING_EVENT);
+        bindings.set_function("_DISABLE_SHOCKING_EVENTS", &EVENT::_DISABLE_SHOCKING_EVENTS);
+        bindings.set_function("_DOES_EVENT_TRACKER_EXIST_FOR_PED", &EVENT::_DOES_EVENT_TRACKER_EXIST_FOR_PED);
+        bindings.set_function("_DOES_EVENT_TRACKERS_EXIST_FOR_PED", &EVENT::_DOES_EVENT_TRACKERS_EXIST_FOR_PED);
+        bindings.set_function("_DOES_SHOCKING_EVENT_EXIST", &EVENT::_DOES_SHOCKING_EVENT_EXIST);
+        bindings.set_function("_EMIT_FISHING_EVENT", &EVENT::_EMIT_FISHING_EVENT);
+        bindings.set_function("_EMIT_GAME_FLOW_EVENT", &EVENT::_EMIT_GAME_FLOW_EVENT);
+        bindings.set_function("_EMIT_INVENTORY_FLOW_EVENT", &EVENT::_EMIT_INVENTORY_FLOW_EVENT);
+        bindings.set_function("_EMIT_MISSION_FLOW_EVENT", &EVENT::_EMIT_MISSION_FLOW_EVENT);
+        bindings.set_function("_EMIT_PROGRESS_FLOW_EVENT", &EVENT::_EMIT_PROGRESS_FLOW_EVENT);
+        bindings.set_function("_EMIT_WORLD_FLOW_EVENT", &EVENT::_EMIT_WORLD_FLOW_EVENT);
+        bindings.set_function("_EVENT_CHECK_PED_TRACKED_EVENT_FROM_PED", &EVENT::_EVENT_CHECK_PED_TRACKED_EVENT_FROM_PED);
+        bindings.set_function("_EVENT_CHECK_PED_TRACKED_EVENTS_FROM_PED", &EVENT::_EVENT_CHECK_PED_TRACKED_EVENTS_FROM_PED);
+        bindings.set_function("_EVENT_FLUSH_ALL_EVENT_TRACKERS", &EVENT::_EVENT_FLUSH_ALL_EVENT_TRACKERS);
+        bindings.set_function("_EVENT_FLUSH_PED_RESPONSE_EVENT_TRACKER", &EVENT::_EVENT_FLUSH_PED_RESPONSE_EVENT_TRACKER);
+        bindings.set_function("_EVENT_FLUSH_TRACKER_FOR_PED", &EVENT::_EVENT_FLUSH_TRACKER_FOR_PED);
+        bindings.set_function("_EVENT_GET_SOURCE_ENTITY_FROM_EVENT", &EVENT::_EVENT_GET_SOURCE_ENTITY_FROM_EVENT);
+        bindings.set_function("_EVENT_GET_TIME_SINCE_EVENT", &EVENT::_EVENT_GET_TIME_SINCE_EVENT);
+        bindings.set_function("_EVENT_HAS_PED_TRACKED_EVENT_WITHIN_TIME", &EVENT::_EVENT_HAS_PED_TRACKED_EVENT_WITHIN_TIME);
+        bindings.set_function("_EVENT_RESET_PED_RESPONSES", &EVENT::_EVENT_RESET_PED_RESPONSES);
+        bindings.set_function("_EVENT_SET_PED_BLOCKED_RESPONSES", &EVENT::_EVENT_SET_PED_BLOCKED_RESPONSES);
+        bindings.set_function("_FIRE_GAME_EVENT_WITH_PARAMS", &EVENT::_FIRE_GAME_EVENT_WITH_PARAMS);
+        bindings.set_function("_SET_EVENT_TRACKER_FOR_PED", &EVENT::_SET_EVENT_TRACKER_FOR_PED);
+        bindings.set_function("_SET_SHOCKING_EVENT_RANGE_MULTIPLIER", &EVENT::_SET_SHOCKING_EVENT_RANGE_MULTIPLIER);
+        bindings.set_function("_SET_SUPPRESS_AMBIENT_EVENTS", &EVENT::_SET_SUPPRESS_AMBIENT_EVENTS);
+        bindings.set_function("ADD_SHOCKING_EVENT_AT_POSITION", &EVENT::ADD_SHOCKING_EVENT_AT_POSITION);
+        bindings.set_function("ADD_SHOCKING_EVENT_FOR_ENTITY", &EVENT::ADD_SHOCKING_EVENT_FOR_ENTITY);
+        bindings.set_function("IS_SHOCKING_EVENT_IN_SPHERE", &EVENT::IS_SHOCKING_EVENT_IN_SPHERE);
+        bindings.set_function("REMOVE_ALL_SHOCKING_EVENTS", &EVENT::REMOVE_ALL_SHOCKING_EVENTS);
+        bindings.set_function("REMOVE_ALL_SHOCKING_EVENTS_OF_TYPE", &EVENT::REMOVE_ALL_SHOCKING_EVENTS_OF_TYPE);
+        bindings.set_function("REMOVE_SHOCKING_EVENT", &EVENT::REMOVE_SHOCKING_EVENT);
+        bindings.set_function("REMOVE_SHOCKING_EVENT_SPAWN_BLOCKING_AREAS", &EVENT::REMOVE_SHOCKING_EVENT_SPAWN_BLOCKING_AREAS);
+        bindings.set_function("SET_DECISION_MAKER", &EVENT::SET_DECISION_MAKER);
+        bindings.set_function("SET_DECISION_MAKER_TO_DEFAULT", &EVENT::SET_DECISION_MAKER_TO_DEFAULT);
+        bindings.set_function("SUPPRESS_AGITATION_EVENTS_NEXT_FRAME", &EVENT::SUPPRESS_AGITATION_EVENTS_NEXT_FRAME);
+        bindings.set_function("SUPPRESS_SHOCKING_EVENTS_NEXT_FRAME", &EVENT::SUPPRESS_SHOCKING_EVENTS_NEXT_FRAME);
+    }
+}

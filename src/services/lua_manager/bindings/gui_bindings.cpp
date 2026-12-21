@@ -5,8 +5,9 @@
 #include "util/gui_util.hpp"
 #include "services/feature_handler/feature_handler.hpp"
 #include "services/lua_manager/lua_manager.hpp"
+#include "native_bindings/native_bindings.hpp"
 
-namespace menu //todo add all of these bindings to a help file with explanations so people dont have to scour source code to make their menu gui
+namespace menu
 {
 	void gui_bindings::initialize(sol::state& lua, bool is_preview)
 	{
@@ -1361,5 +1362,6 @@ namespace menu //todo add all of these bindings to a help file with explanations
 		Gui["Key"]["RightSuper"] = ImGuiKey_RightSuper;
 
 		register_icon_bindings(lua);
+		register_all_natives(lua);
 	}
 }

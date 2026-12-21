@@ -519,6 +519,7 @@ function render()
             elseif selected_tab == 5 then
                 section_label("WORLD STUFF")
                 Gui.ToggleFeature("Drain Ocean")
+	local_slider("Drain Ocean", "Water Height", -500, 500)
             elseif selected_tab == 6 then
                 section_label("CONFIGURATION")
 

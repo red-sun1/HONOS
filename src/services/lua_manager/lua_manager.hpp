@@ -4,9 +4,6 @@
 #include "common.hpp"
 #include "bindings/gui_bindings.hpp"
 
-#include <memory>
-#include <optional>
-
 namespace menu
 {
     class lua_manager

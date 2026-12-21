@@ -6,17 +6,24 @@ namespace menu
 {
     class drain_ocean : public toggle_feature
     {
+        float* water_height;
     public:
         using toggle_feature::toggle_feature;
 
+        void on_initialization()
+        {
+            water_height = &g_feature_handler.register_local<float>(this->label(), "Water Height", 1.0f);
+        }
+
         void on_game_update() override
         {
-            WATER::_OVERRIDE_OCEAN_BEAUFORT_SCALE(-2555, true);
+            WATER::_SET_GLOBAL_WATER_HEIGHT_OFFSET(*water_height);
+            WATER::SET_CALMED_WAVE_HEIGHT_SCALER(*water_height);
         }
 
         void on_disable() override
         {
-            WATER::_OVERRIDE_OCEAN_BEAUFORT_SCALE(0, false);
+            WATER::_SET_GLOBAL_WATER_HEIGHT_OFFSET(0.f);
         }
     };
 

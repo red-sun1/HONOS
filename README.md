@@ -1,5 +1,12 @@
 Menu for GTA6 Vodka PC Port. Tested on 1.02 only. Menu will continue to be worked on until DEC 28. Will be back to work on it sometime in April/May for the real PC Port. I will have someone trusted be able to merge prs and review issues while im gone.
 
+## Docs
+Most if not all of the lua bindings can be found here. 
+[Lua Documentation](docs/lua_documentation.md)
+In the source they are found at [here](https://github.com/red-sun1/HONOS/blob/main/src/services/lua_manager/bindings)
+
+[Todo List](docs/TODO.md)
+
 ## Using
 Download the dll from unknowncheats or build your own here, use an injector like xenos or extreme injector to inject into vodka.exe
 The menu will generate the default gui along with all its other data into %APPDATA%/TheGreenBandit/Honos
@@ -30,6 +37,6 @@ cmake .. -DCMAKE_POLICY_VERSION_MINIMUM=3.5
 ```
 
 ## Credits
--- red-sun1 (TheGreenBandit)
--- https://github.com/YimMenu/YimMenu (for their old menu layout which i liked)
+-- 
+-- 
 
